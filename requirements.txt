@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+lxml
+duckduckgo-search
+selenium
+webdriver-manager
